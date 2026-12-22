@@ -83,17 +83,23 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="assets/css/admissions-aura.css" />
 </head>
 <body class="bg-[#FAF8F5] text-slate-800 font-sans antialiased selection:bg-brand-accent selection:text-brand-navy pb-16 lg:pb-0">
   <!-- 1. TOP ANNOUNCEMENT TICKER -->
   <div class="bg-gradient-to-r from-amber-600 via-amber-500 to-amber-600 text-slate-950 py-2.5 px-4 sm:px-6 lg:px-8 text-xs font-semibold shadow-inner border-b border-amber-400/40">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
-      <div class="flex items-center gap-2.5 mx-auto sm:mx-0">
-        <span class="inline-flex items-center gap-1 bg-brand-navy text-amber-300 text-[11px] font-extrabold px-3 py-0.5 rounded-full uppercase tracking-wider shadow-xs">
+      <div class="flex items-center gap-2.5 min-w-0 flex-1">
+        <span class="ics-ticker-badge inline-flex items-center gap-1 shrink-0 whitespace-nowrap bg-brand-navy text-amber-300 text-[11px] font-extrabold px-3 py-0.5 rounded-full uppercase tracking-wider shadow-xs">
           <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping"></span>
-          Admissions 2026–27
+          Admissions 2027–28
         </span>
-        <span class="font-medium text-slate-900">Enrolments Open from Kindergarten (Nursery) to Class X</span>
+        <div class="ics-ticker-marquee text-[11.5px] sm:text-xs leading-snug" aria-label="Enrolments Open from Kindergarten (Nursery) to Class X">
+          <div class="ics-ticker-marquee-track">
+            <span class="ics-ticker-marquee-item">Enrolments Open from Kindergarten (Nursery) to Class X</span>
+            <span class="ics-ticker-marquee-item" aria-hidden="true">Enrolments Open from Kindergarten (Nursery) to Class X</span>
+          </div>
+        </div>
       </div>
       <div class="hidden md:flex items-center gap-5 text-xs font-bold">
         <button type="button" data-open-call-modal class="hover:text-brand-navy transition flex items-center gap-1.5 cursor-pointer">
@@ -114,48 +120,48 @@
 
   <!-- 2. MAIN NAVIGATION HEADER -->
   <header class="sticky top-0 z-50 bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E8E1D5] shadow-xs transition-all">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-3.5">
-      <div class="flex items-center justify-between gap-4">
+    <div class="max-w-7xl mx-auto px-3 sm:px-5 lg:px-4 xl:px-6 py-2.5 sm:py-3 xl:py-3.5">
+      <div class="flex items-center justify-between gap-2 sm:gap-3 xl:gap-4">
         
         <!-- School Crest & Brand Name -->
-        <a href="index.html" class="flex items-center gap-3.5 sm:gap-4 group shrink-0">
-          <div class="relative w-14 h-14 sm:w-16 sm:h-16 shrink-0 group-hover:scale-105 transition-all">
+        <a href="index.html" class="flex items-center gap-2 sm:gap-3 lg:gap-2 xl:gap-3.5 group shrink-0 min-w-0">
+          <div class="relative w-10 h-10 sm:w-14 sm:h-14 lg:w-10 lg:h-10 xl:w-14 xl:h-14 shrink-0 group-hover:scale-105 transition-all">
             <img src="assets/logo.png" alt="Indian Central School Crest Logo" class="w-full h-full object-contain drop-shadow-md" />
           </div>
-          <div class="flex flex-col">
-            <span class="font-serif font-black text-lg sm:text-xl lg:text-[23px] text-brand-navy tracking-tight leading-none group-hover:text-brand-blue transition">
+          <div class="flex flex-col min-w-0">
+            <span class="font-serif font-black text-[15px] sm:text-xl lg:text-[15px] xl:text-[21px] text-brand-navy tracking-tight leading-none whitespace-nowrap group-hover:text-brand-blue transition">
               INDIAN CENTRAL SCHOOL
             </span>
-            <span class="font-sans text-[10px] sm:text-xs font-bold text-slate-500 tracking-[0.16em] uppercase mt-1 flex items-center gap-1.5">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            <span class="font-sans text-[9px] sm:text-xs lg:text-[8.5px] xl:text-[11px] font-bold text-slate-500 tracking-[0.07em] sm:tracking-[0.14em] lg:tracking-[0.05em] xl:tracking-[0.14em] uppercase mt-1 whitespace-nowrap flex items-center gap-1 xl:gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span>
               A.T. Gate, Gaya Ji &bull; Estd. 2000
             </span>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
-        <nav class="hidden lg:flex items-center gap-0.5 xl:gap-1 text-[13px] font-medium text-slate-700">
-          <a href="index.html" class="px-3 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Home</a>
-          <a href="about.html" class="px-3 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">About Us</a>
-          <a href="notices.html" class="px-3 py-2 rounded-xl text-brand-navy bg-[#EFE9DD] font-bold transition">Notice Board</a>
-          <a href="academics.html" class="px-3 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Academics</a>
-          <a href="facilities.html" class="px-3 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Campus</a>
-          <a href="achievements.html" class="px-3 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Achievements</a>
-          <a href="faculty.html" class="px-3 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Faculty</a>
-          <a href="admissions.html" class="px-3 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Admissions</a>
-          <a href="contact.html" class="px-3 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Contact</a>
+        <nav class="hidden lg:flex items-center gap-0 xl:gap-0.5 text-[11.5px] xl:text-[13px] font-medium text-slate-700 shrink-0">
+          <a href="index.html" class="whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Home</a>
+          <a href="about.html" class="whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">About Us</a>
+          <a href="notices.html" class="whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-brand-navy bg-[#EFE9DD] font-bold transition">Notice Board</a>
+          <a href="academics.html" class="whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Academics</a>
+          <a href="facilities.html" class="whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Campus</a>
+          <a href="achievements.html" class="whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Achievements</a>
+          <a href="faculty.html" class="whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Faculty</a>
+          <a href="admissions.html" title="Admissions Open 2027–28" class="inline-flex items-center gap-1.5 whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Admissions<span class="ics-nav-live-dot w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" aria-hidden="true"></span></a>
+          <a href="contact.html" class="whitespace-nowrap px-1.5 xl:px-2.5 py-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition font-medium">Contact</a>
         </nav>
 
         <!-- Header Action Buttons -->
-        <div class="hidden sm:flex items-center gap-2.5 shrink-0">
-          <a href="admissions.html" class="inline-flex items-center gap-1.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-brand-navy font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md hover:shadow-amber-500/25 transition transform hover:-translate-y-0.5">
-            <i data-lucide="file-pen" class="w-4 h-4 text-brand-navy"></i>
-            Enquire Now
+        <div class="hidden sm:flex items-center gap-2 shrink-0">
+          <a href="admissions.html" class="ics-aura-btn ics-aura-btn--crimson inline-flex items-center gap-1.5 whitespace-nowrap text-white font-extrabold text-xs xl:text-sm px-2.5 xl:px-4 py-2 xl:py-2.5 rounded-xl shadow-md transition transform hover:-translate-y-0.5">
+            <i data-lucide="file-pen" class="w-3.5 h-3.5 xl:w-4 xl:h-4 text-white shrink-0"></i>
+            Apply 2027–28
           </a>
         </div>
 
         <!-- Mobile Menu Toggle Button -->
-        <button id="menu-btn" aria-label="Toggle Navigation" class="lg:hidden p-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition border border-[#E8E1D5]">
+        <button id="menu-btn" aria-label="Toggle Navigation" class="lg:hidden shrink-0 p-1.5 sm:p-2 rounded-xl text-slate-700 hover:text-brand-navy hover:bg-[#EFE9DD] transition border border-[#E8E1D5]">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
@@ -170,16 +176,16 @@
       <a href="facilities.html" class="mobile-link block px-3.5 py-2.5 rounded-xl font-semibold text-slate-800 hover:bg-[#EFE9DD]">Campus</a>
       <a href="achievements.html" class="mobile-link block px-3.5 py-2.5 rounded-xl font-semibold text-slate-800 hover:bg-[#EFE9DD]">Achievements</a>
       <a href="faculty.html" class="mobile-link block px-3.5 py-2.5 rounded-xl font-semibold text-slate-800 hover:bg-[#EFE9DD]">Faculty</a>
-      <a href="admissions.html" class="mobile-link block px-3.5 py-2.5 rounded-xl font-semibold text-slate-800 hover:bg-[#EFE9DD]">Admissions</a>
+      <a href="admissions.html" class="mobile-link flex items-center justify-between px-3.5 py-2.5 rounded-xl font-semibold text-slate-800 hover:bg-[#EFE9DD]"><span class="inline-flex items-center gap-2">Admissions<span class="ics-nav-live-dot w-1.5 h-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span></span><span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">2027–28</span></a>
       <a href="contact.html" class="mobile-link block px-3.5 py-2.5 rounded-xl font-semibold text-slate-800 hover:bg-[#EFE9DD]">Contact</a>
       <a href="https://play.google.com/store/apps/details?id=indian.schoolapp.indian" target="_blank" class="mobile-link flex items-center justify-between px-3.5 py-2.5 rounded-xl font-bold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 mt-2">
         <span class="flex items-center gap-2"><i data-lucide="smartphone" class="w-4 h-4"></i> "Indian Central School, Gaya" App</span>
         <span class="text-[11px] bg-emerald-600 text-white px-2 py-0.5 rounded-full font-bold">Google Play</span>
       </a>
       <div class="pt-2">
-        <a href="admissions.html" class="mobile-link flex items-center justify-center gap-2 w-full bg-gradient-to-r from-amber-500 to-amber-600 text-brand-navy font-extrabold py-3.5 rounded-xl shadow-md">
+        <a href="admissions.html" class="ics-aura-btn mobile-link flex items-center justify-center gap-2 w-full bg-gradient-to-r from-amber-500 to-amber-600 text-brand-navy font-extrabold py-3.5 rounded-xl shadow-md">
           <i data-lucide="file-pen" class="w-5 h-5"></i>
-          Apply for Admission Online
+          Apply for Admission (2027–28)
         </a>
       </div>
     </div>
@@ -278,7 +284,7 @@
             <li><a href="facilities.html" class="hover:text-amber-400 transition flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i> Campus Facilities</a></li>
             <li><a href="achievements.html" class="hover:text-amber-400 transition flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i> Hall of Fame &amp; Awards</a></li>
             <li><a href="faculty.html" class="hover:text-amber-400 transition flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i> Faculty Directory (27)</a></li>
-            <li><a href="admissions.html" class="hover:text-amber-400 transition flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i> Admissions 2026–27</a></li>
+            <li><a href="admissions.html" class="hover:text-amber-400 transition flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i> Admissions 2027–28</a></li>
           </ul>
         </div>
 
@@ -350,6 +356,8 @@
         <div class="flex flex-wrap items-center justify-center md:justify-start gap-2">
           <span>&copy; 2026 Indian Central School. All Rights Reserved.</span>
           <span class="opacity-30 hidden sm:inline">&bull;</span>
+          <button type="button" data-open-consent class="hover:text-amber-400 underline underline-offset-2 transition cursor-pointer">Cookie Preferences</button>
+          <span class="opacity-30 hidden sm:inline">&bull;</span>
           <span class="hidden sm:inline">A.T. Gate, Gaya - Sherghati Road, Gaya Ji, Bihar 824211</span>
           <span class="opacity-30 hidden sm:inline">&bull;</span>
           <span class="hidden sm:inline">Powered by <a href="https://sjdigitals.vercel.app" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline font-bold">SJ Digitals</a></span>
@@ -405,12 +413,12 @@
       <i data-lucide="phone" class="w-4 h-4 text-amber-400"></i>
       Call School
     </button>
-    <a href="https://wa.me/918877592738?text=Hello,%20I%20am%20enquiring%20about%20admissions%20at%20Indian%20Central%20School" target="_blank" class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow">
+    <a href="https://wa.me/918877592738?text=Hello,%20I%20am%20enquiring%20about%20admissions%20for%20Session%202027-28%20at%20Indian%20Central%20School" target="_blank" class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow">
       <i data-lucide="message-circle" class="w-4 h-4"></i>
       WhatsApp
     </a>
-    <a href="admissions.html" class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-amber-500 text-brand-navy text-xs font-bold shadow">
-      <i data-lucide="file-pen" class="w-4 h-4"></i>
+    <a href="admissions.html" class="ics-aura-btn ics-aura-btn--crimson ics-aura-btn--compact flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl text-white text-xs font-extrabold shadow">
+      <i data-lucide="file-pen" class="w-4 h-4 text-white"></i>
       Apply Now
     </a>
   </div>
@@ -688,7 +696,7 @@
 
       <!-- Quick Action Buttons -->
       <div class="pt-2 flex flex-col sm:flex-row gap-2 border-t border-slate-100">
-        <a href="https://wa.me/918877592738?text=Hello,%20I%20am%20enquiring%20about%20Indian%20Central%20School" target="_blank" class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-xs transition">
+        <a href="https://wa.me/918877592738?text=Hello,%20I%20am%20enquiring%20about%20admissions%20for%20Session%202027-28%20at%20Indian%20Central%20School" target="_blank" class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-xs transition">
           <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp Chat
         </a>
         <a href="admissions.html" class="flex-1 py-2.5 px-3 rounded-xl bg-brand-navy hover:bg-brand-blue text-amber-300 text-xs font-bold flex items-center justify-center gap-2 transition">
@@ -698,5 +706,6 @@
     </div>
   </div>
 <script src="assets/js/dynamic-notices.js"></script>
+<script src="assets/js/admissions-spotlight.js" defer></script>
 </body>
 </html>

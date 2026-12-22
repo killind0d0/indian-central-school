@@ -7,7 +7,7 @@ A responsive web portal designed for **Indian Central School** (A.T. Gate, Gaya 
 - **GitHub Pages**: [https://killind0d0.github.io/indian-central-school/](https://killind0d0.github.io/indian-central-school/)
 
 ## Key Features Built
-1. **Top Notice Ticker**: Live admissions notice for Session 2026–27 + direct contact details + Parent App link.
+1. **Top Notice Ticker**: Live admissions notice for Session 2027–28 + direct contact details + Parent App link.
 2. **Hero Section**: Academic badges (Est. 2000, 25+ Years Legacy, 4.5★ Rating) + dual Call-to-Actions.
 3. **Institutional Stats Counter**: Key trust metrics for parents (25+ Years Excellence).
 4. **Principal's Desk Message**: Mission, values, and leadership statement.
