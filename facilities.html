@@ -440,6 +440,34 @@
         </div>
       </div>
 
+      <!-- STUDENT LIFE, EDUCATIONAL TOURS & ACTIVITIES GALLERY -->
+      <div id="student-life" class="mt-20 pt-16 border-t border-[#E6DFC9] scroll-mt-24">
+        <div class="text-center max-w-3xl mx-auto mb-10 space-y-2.5">
+          <span class="inline-flex items-center gap-1.5 text-amber-800 font-bold text-xs uppercase tracking-[0.2em] bg-white px-4 py-1.5 rounded-full border border-amber-200 shadow-xs">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-600"></i>
+            Student Life &amp; Beyond
+          </span>
+          <h3 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-navy tracking-tight">
+            Tours, Exhibitions, Sports &amp; Celebrations
+          </h3>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            Moments of discovery, teamwork, community service, and pride captured across educational outings, campus exhibitions, plantation drives, and stage celebrations.
+          </p>
+        </div>
+
+        <!-- Dynamic Filter Bar -->
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-[#E6DFC9] shadow-xs mb-8 space-y-3">
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2" id="activities-filter-pills"></div>
+          <div class="flex items-center justify-between text-[11px] text-slate-500 pt-2 border-t border-[#F0EAE1]">
+            <span>Click any photo to view full size</span>
+            <span id="activities-count-text" class="font-bold text-brand-navy">Loading moments...</span>
+          </div>
+        </div>
+
+        <!-- Dynamic Activities Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="activities-gallery-grid"></div>
+      </div>
+
     </div>
   </section>
 
@@ -901,6 +929,7 @@
     </div>
   </div>
   <script src="assets/js/dynamic-campus.js"></script>
+  <script src="assets/js/dynamic-activities.js" defer></script>
 <script src="assets/js/admissions-spotlight.js" defer></script>
 </body>
 </html>

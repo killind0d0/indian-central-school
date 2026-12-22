@@ -1,0 +1,272 @@
+[
+  {
+    "id": "act-bodhgaya-science",
+    "title": "Educational Visit to Bodhgaya Science Centre",
+    "category": "tours",
+    "categoryLabel": "Tours & Outreach",
+    "image": "assets/activities/tours/bodhgaya-science-centre.jpg",
+    "description": "Primary students and teachers gather outside Bodhgaya Science Centre for a memorable day of hands-on discovery.",
+    "featured": true,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-science-exhibition",
+    "title": "Science & Craft Exhibition Presentation",
+    "category": "exhibitions",
+    "categoryLabel": "Exhibitions & Craft",
+    "image": "assets/activities/events/science-craft-exhibition.jpg",
+    "description": "Young innovators explain their working model to visiting guests during the school Science and Craft Exhibition.",
+    "featured": true,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-annual-pyramid",
+    "title": "Five-Tier Human Pyramid at Annual Day",
+    "category": "cultural",
+    "categoryLabel": "Cultural & Stage",
+    "image": "assets/activities/events/annual-day-five-tier-pyramid.jpg",
+    "description": "Students showcase balance, trust, and teamwork during the Annual Day Function and Prize Distribution Ceremony at Gaya College.",
+    "featured": true,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-sapling-drive",
+    "title": "Sapling Plantation Drive",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/sapling-plantation-drive.jpg",
+    "description": "House teams hold young saplings outdoors, taking an active role in nurturing a greener tomorrow.",
+    "featured": true,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-ceremonial-salute",
+    "title": "Ceremonial Salute in White Uniform",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/ceremonial-salute-white-uniform.jpg",
+    "description": "Students in crisp white uniforms and tricolour sashes offer a disciplined ceremonial salute beneath the school banner.",
+    "featured": true,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-trophy-boys",
+    "title": "Celebrating Golden Trophy Victory",
+    "category": "honors",
+    "categoryLabel": "Honors & Celebrations",
+    "image": "assets/activities/honors/golden-trophy-boys-team.jpg",
+    "description": "Students gather proudly around a golden trophy and medal during an inter-school celebration.",
+    "featured": true,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-outdoor-excursion",
+    "title": "Outdoor Educational Excursion",
+    "category": "tours",
+    "categoryLabel": "Tours & Outreach",
+    "image": "assets/activities/tours/outdoor-educational-excursion.jpg",
+    "description": "Students and faculty gather together on sunlit stone terraces during an outdoor educational excursion.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-vishnupada-blanket",
+    "title": "Blanket Drive Near Vishnupada Temple",
+    "category": "tours",
+    "categoryLabel": "Tours & Outreach",
+    "image": "assets/activities/tours/vishnupada-blanket-drive.jpg",
+    "description": "Students take part in a compassionate outreach initiative, distributing warm blankets to elderly community members outside the Vishnupada temple complex.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-buddha-statue",
+    "title": "Visit to Monumental Buddha Statue",
+    "category": "tours",
+    "categoryLabel": "Tours & Outreach",
+    "image": "assets/activities/tours/buddha-statue-outing.jpg",
+    "description": "Students and faculty pause before a towering seated Buddha statue during an educational outing.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-model-judging",
+    "title": "Judging Student Exhibition Models",
+    "category": "exhibitions",
+    "categoryLabel": "Exhibitions & Craft",
+    "image": "assets/activities/events/exhibition-model-judging.jpg",
+    "description": "Judges review handmade architectural models while students and parents look on during the campus exhibition.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-ekta-rangoli",
+    "title": "Celebrating Unity Through Rangoli Art",
+    "category": "exhibitions",
+    "categoryLabel": "Exhibitions & Craft",
+    "image": "assets/activities/events/ekta-unity-rangoli.jpg",
+    "description": "Students stand together behind a vibrant floor rangoli titled Ekta, reflecting mutual respect and shared harmony.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-digital-rangoli",
+    "title": "Technology & Digital India Rangoli",
+    "category": "exhibitions",
+    "categoryLabel": "Exhibitions & Craft",
+    "image": "assets/activities/events/digital-india-rangoli.jpg",
+    "description": "Students stand proudly beside their colourful classroom rangoli celebrating technology and digital progress.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-shapes-craft",
+    "title": "Shapes & Festive Classroom Craft",
+    "category": "exhibitions",
+    "categoryLabel": "Exhibitions & Craft",
+    "image": "assets/activities/events/shapes-festive-craft.jpg",
+    "description": "Young learners in winter uniforms work happily on colourful shape worksheets and festive craft inside their classroom.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-lamp-lighting",
+    "title": "Ceremonial Inaugural Lamp Lighting",
+    "category": "cultural",
+    "categoryLabel": "Cultural & Stage",
+    "image": "assets/activities/events/ceremonial-lamp-lighting.jpg",
+    "description": "School leaders and honoured guests light the traditional brass lamp to inaugurate a campus celebration.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-patriotic-pyramid",
+    "title": "Patriotic Human Pyramid Performance",
+    "category": "cultural",
+    "categoryLabel": "Cultural & Stage",
+    "image": "assets/activities/events/patriotic-human-pyramid.jpg",
+    "description": "Students demonstrate teamwork and poise in a vibrant outdoor pyramid performance during school celebrations.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-health-camp-team",
+    "title": "Faculty & Visiting Health Camp Team",
+    "category": "cultural",
+    "categoryLabel": "Cultural & Stage",
+    "image": "assets/activities/events/health-checkup-camp-team.jpg",
+    "description": "School staff and the visiting medical team come together during a campus multi-specialty health check-up camp.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-faculty-group",
+    "title": "Faculty & Staff Group Portrait",
+    "category": "cultural",
+    "categoryLabel": "Cultural & Stage",
+    "image": "assets/activities/events/faculty-staff-group.jpg",
+    "description": "Faculty and staff members gather together in school attire during a campus occasion.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-plantation-assembly",
+    "title": "Tree Plantation Assembly",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/tree-plantation-assembly.jpg",
+    "description": "Rows of students stand ready with saplings in hand before beginning the outdoor plantation drive.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-ssb-ceremony",
+    "title": "Plantation Ceremony With SSB Officers",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/ssb-plantation-ceremony.jpg",
+    "description": "Sashastra Seema Bal (29th Bn) officers water a freshly planted sapling alongside a school representative.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-students-ssb",
+    "title": "Students & Force During Plantation",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/students-ssb-plantation.jpg",
+    "description": "Students hold saplings beside an officer under the Azadi Ka Amrit Mahotsav banner.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-planting-together",
+    "title": "Planting Young Saplings Together",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/planting-saplings-together.jpg",
+    "description": "Students work side by side outdoors, carefully placing young saplings into the ground.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-tricolour-flag",
+    "title": "Flag Ceremony in Tricolour Attire",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/tricolour-flag-ceremony.jpg",
+    "description": "Students wear tricolour turbans and sashes while standing in formation beside the school flagpole.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-interhouse-flag",
+    "title": "Inter-House March & School Flag",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/inter-house-march-flag.jpg",
+    "description": "Students line up in house uniforms on the athletic ground ahead of an inter-house sports march.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-khelo-india",
+    "title": "Khelo India Athletics League",
+    "category": "sports",
+    "categoryLabel": "Sports & Plantation",
+    "image": "assets/activities/sports-eco/khelo-india-athletics.jpg",
+    "description": "Student athletes stand proudly with their coaches and school flag before the Khelo India banner.",
+    "featured": false,
+    "crop": "object-center"
+  },
+  {
+    "id": "act-medal-felicitation",
+    "title": "Student Receiving Medal on Stage",
+    "category": "honors",
+    "categoryLabel": "Honors & Celebrations",
+    "image": "assets/activities/honors/student-medal-felicitation.jpg",
+    "description": "A proud young student smiles warmly as she receives a medal during the school stage felicitation ceremony.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-trophy-girls",
+    "title": "Girl Students With Golden Trophy",
+    "category": "honors",
+    "categoryLabel": "Honors & Celebrations",
+    "image": "assets/activities/honors/golden-trophy-girls-team.jpg",
+    "description": "Four smiling students proudly display their golden trophy and medals together after a school competition.",
+    "featured": false,
+    "crop": "object-top"
+  },
+  {
+    "id": "act-golden-plaque",
+    "title": "Golden School Recognition Plaque",
+    "category": "honors",
+    "categoryLabel": "Honors & Celebrations",
+    "image": "assets/activities/honors/golden-school-plaque.jpg",
+    "description": "School leadership receives the Golden School recognition plaque during an indoor ceremonial presentation.",
+    "featured": false,
+    "crop": "object-top"
+  }
+]

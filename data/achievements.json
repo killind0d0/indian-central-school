@@ -86,5 +86,37 @@
     "image": "assets/achievements/student-awards/IMG_20260903_121556.jpg",
     "description": "Regional Debate & Cultural Fest Winner",
     "date": "2026"
+  },
+  {
+    "id": "ach-12",
+    "title": "Student Receiving Medal on Stage",
+    "category": "Student Award",
+    "image": "assets/activities/honors/student-medal-felicitation.jpg",
+    "description": "A proud young student smiles warmly as she receives a medal during the school stage felicitation ceremony.",
+    "date": ""
+  },
+  {
+    "id": "ach-13",
+    "title": "Celebrating Golden Trophy Victory",
+    "category": "Student Award",
+    "image": "assets/activities/honors/golden-trophy-boys-team.jpg",
+    "description": "Students gather proudly around a golden trophy and medal during an inter-school celebration.",
+    "date": ""
+  },
+  {
+    "id": "ach-14",
+    "title": "Girl Students With Golden Trophy",
+    "category": "Student Award",
+    "image": "assets/activities/honors/golden-trophy-girls-team.jpg",
+    "description": "Four smiling students proudly display their golden trophy and medals together after a school competition.",
+    "date": ""
+  },
+  {
+    "id": "ach-15",
+    "title": "Golden School Recognition Plaque",
+    "category": "Leadership",
+    "image": "assets/activities/honors/golden-school-plaque.jpg",
+    "description": "School leadership receives the Golden School recognition plaque during an indoor ceremonial presentation.",
+    "date": ""
   }
 ]

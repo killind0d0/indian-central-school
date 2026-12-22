@@ -613,30 +613,7 @@
     </div>
   </section>
 
-  <script>
-    const achPills = document.querySelectorAll('.ach-pill');
-    const achCards = document.querySelectorAll('.achievement-card');
-
-    achPills.forEach(pill => {
-      pill.addEventListener('click', () => {
-        achPills.forEach(p => {
-          p.classList.remove('active', 'bg-brand-navy', 'text-amber-300', 'border-brand-navy', 'shadow-xs');
-          p.classList.add('bg-[#FAF8F5]', 'text-slate-700', 'border-[#E6DFC9]');
-        });
-        pill.classList.add('active', 'bg-brand-navy', 'text-amber-300', 'border-brand-navy', 'shadow-xs');
-        pill.classList.remove('bg-[#FAF8F5]', 'text-slate-700', 'border-[#E6DFC9]');
-
-        const cat = pill.getAttribute('data-ach-cat');
-        achCards.forEach(card => {
-          if (cat === 'all' || card.getAttribute('data-ach-cat') === cat) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-      });
-    });
-  </script>
+  <!-- Achievements filtering powered by assets/js/dynamic-achievements.js -->
 
   <!-- FOOTER -->
   <footer class="bg-brand-navy text-white pt-16 pb-12 border-t border-[#E6DFC9]">
